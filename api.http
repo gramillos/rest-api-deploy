@@ -1,0 +1,29 @@
+GET http://localhost:3000/movies
+
+###
+
+GET http://localhost:3000/movies/b6e03689-cccd-478e-8565-d92f40813b13
+
+###
+
+GET http://localhost:3000/movies?genre=Action
+
+###
+
+POST http://localhost:3000/movies
+Content-Type: application/json
+
+{
+    "title": 1,
+    "year": "pepote"
+
+}
+
+###
+
+PATCH  http://localhost:3000/movies/8fb17ae1-bdfe-45e5-a871-4772d7e526b8
+Content-Type: application/json
+
+{
+    "year": 2010
+}
